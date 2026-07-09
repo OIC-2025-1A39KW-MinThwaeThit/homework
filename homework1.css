@@ -1,0 +1,152 @@
+body{
+    background-color: #EFE9E1;
+}.title{
+    color: #F2F4F3;
+    font-size: 24px;
+    font-weight: bold;
+    font-style: italic;
+}
+header{
+    background-color: #49111C;
+    padding: 20px;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 0 0 10px 10px;
+    
+    
+}.main{
+    display: flex;
+    gap: 250px;
+}
+@media (max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .menu{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+    
+
+.menu-btn{
+    background-color: #49111C;
+    color: #F2F4F3;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-style: italic;
+    font-size: 16px;
+
+    text-decoration: none;
+    display: inline-block;
+}
+.menu-btn:hover{
+    opacity: 0.8;
+}
+.labeltitle{
+    color: #49111C;
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+    gap: 20px;
+}
+.labeljptitle{
+    color: #49111C;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+    gap: 20px;
+}
+.perfume-container{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.perfume-item{
+    background-color: #F2F4F3;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+    text-align: center;
+}
+.perfume-item img{
+    width: 100%;
+    height: 300px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.foot{
+    text-align: right;
+}
+.main-container{
+    display:grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+}
+.form-container{
+    display:flex;
+    flex-direction:column;
+    gap: 15px;
+    text-align: center;
+}
+#result img{
+    width: 250px;
+    height: auto;
+    text-align: center;
+    align-items: center;
+    border-radius: 20px;
+}
+#result{
+    text-align: center;
+}
+#gender{
+     height: 40px;
+     border: 2px solid #49111C;
+     background-color: #F2F4F3;
+     border-radius: 10px;
+     color: #49111C;
+     font-style:inherit;
+}
+label{
+    font-style: italic;
+}#scent{
+    height: 40px;
+     border: 2px solid #49111C;
+     background-color: #F2F4F3;
+     border-radius: 10px;
+     color: #49111C;
+     font-style:inherit;
+}
+#place{
+    height: 40px;
+     border: 2px solid #49111C;
+     background-color: #F2F4F3;
+     border-radius: 10px;
+     color: #49111C;
+     font-style:inherit;
+}
+.reco{
+    font-style:italic;
+}
+.buttonrecom{
+    height: 50px;
+    border: 3px solid #EFE9E1;
+    border-radius: 20px;
+    background-color: #49111C;
+    color: #EFE9E1;
+    shape-outside: margin-box;
+}
+.foot-text{
+    text-align: right;
+    font-style: italic;
+}
