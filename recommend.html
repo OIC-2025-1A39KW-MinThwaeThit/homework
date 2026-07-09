@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="homework1.css">
+    <script src="recommend.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1 class="title">Find Your Perfect Perfume</h1>
+       <nav>
+    <a href="index.html" class="menu-btn">Home</a>
+    <a href="recommend.html" class="menu-btn">Recommend</a>
+    <a href="other.html" class="menu-btn">Other</a>
+</nav>
+ </header>
+
+ <h1>おすすめ香水診断</h1>
+
+ <div class="main-container">
+    
+    <form class="form-container">
+
+        <label >性別</label>
+        <select id="gender" required >
+            <option value="">選択してください。</option>
+            <option value="male">男性</option>
+            <option value="female">女性</option>
+        </select>
+
+        <br><br>
+
+
+        <label >好きな香り</label>
+        <select id="scent" required>
+            <option value="">選択してください。</option>
+            <option value="sweet">Sweet</option>
+            <option value="fresh" >Fresh</option>
+            <option value="woody" >Woody</option>
+        </select>
+        <br><br>
+
+        <label for="">使用場所</label>
+        <select  id="place" required>
+        <option value="">選択してくだい</option>
+        <option value="school">School</option>
+        <option value="work">Work</option>
+        <option value="date">Date</option>
+        <option value="night club">Night Club</option>
+</select>
+<h3 class="reco">選択したらRecommendを押してください。</h3>
+<button class="buttonrecom" type="button" onclick="recommendPerfume()">Recommend</button>
+    </form>
+    
+
+    <div id="result">
+        <img id="perfumeImage" src="perfume/nya.jpeg" alt="">
+
+        <h2 id="perfumeName">Kim Ji Won</h2>
+
+        <p id="perfumeDescription">MY LOVELY</p>
+    </div>
+ </div>
+ 
+</body>
+</html>
